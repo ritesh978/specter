@@ -21,6 +21,12 @@
 
 </div>
 
+
+---
+
+## 🎬 Live Demo
+
+[![asciicast](https://asciinema.org/a/XDO43jWsG9KcgAbQ.svg)](https://asciinema.org/a/XDO43jWsG9KcgAbQ)
 ---
 
 ## 📖 Overview
