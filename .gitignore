@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Runtime Outputs
+reports/
+*.json
+scan_output.xml
+
+# Backup files
+*.save
+
+# OS files
+.DS_Store
